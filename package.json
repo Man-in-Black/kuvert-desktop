@@ -1,8 +1,9 @@
 {
   "name": "kuvert-desktop",
   "productName": "Kuvert",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "private": true,
+  "license": "AGPL-3.0-or-later",
   "description": "Kuvert als Desktop-App – schlanke Hülle um die Kuvert-Weboberfläche",
   "homepage": "https://github.com/Man-in-Black/kuvert-desktop",
   "author": "Kuvert",
